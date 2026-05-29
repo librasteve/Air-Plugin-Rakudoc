@@ -1,0 +1,27 @@
+{
+  "auth": "zef:librasteve",
+  "authors": [
+    "librasteve"
+  ],
+  "build-depends": [
+  ],
+  "depends": [
+    "Air",
+    "Air::Plugin::Hilite"
+  ],
+  "description": "Render Pod6/rakudoc to HTML in the Air web framework, with Hilite code highlighting",
+  "license": "Artistic-2.0",
+  "name": "Air::Plugin::Rakudoc",
+  "perl": "6.d",
+  "provides": {
+    "Air::Plugin::Rakudoc": "lib/Air/Plugin/Rakudoc.rakumod"
+  },
+  "resources": [
+  ],
+  "source-url": "https://github.com/librasteve/Air-Plugin-Rakudoc.git",
+  "tags": [
+  ],
+  "test-depends": [
+  ],
+  "version": "0.0.1"
+}

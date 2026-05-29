@@ -1,0 +1,6 @@
+use Test;
+use Air::Plugin::Rakudoc;
+
+pass "replace me";
+
+done-testing;
